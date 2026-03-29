@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+scikit-learn
+nltk
+requests
+langdetect
+tensorflow
